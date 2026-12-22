@@ -1,0 +1,309 @@
+/* ===== stitch.css : UI/UX baru — "Tactical Telemetry" (obsidian #0A1420 · cyan #FF8A3D · amber #E5A84B) ===== */
+:root{--ink:#0A1016;--pink:#FF8A3D;--soft:#14243a;--blue:#7CC7FF;--tx:#F5F7FA;--mut:#C3CDD8;--pan:#101A24;--pan2:#18304a;--line:#34506E}
+html,body{background:#05080f;font-family:Ubuntu,Nunito,"Segoe UI",sans-serif;color:var(--tx)}
+#stage{background:#05080f}
+h1,h2,.mbtn b,.top b{font-family:"Exo 2",Anton,Impact,sans-serif!important}
+/* latar */
+#start,.mbg{background:#05080f url(../assets/img/workshop.svg) center/cover no-repeat}
+#start::before,.mbg::before{background:none!important;animation:none!important}
+
+.bg::before,.bg::after{opacity:.25}
+/* judul */
+#start h1,.mtitle h1{color:var(--tx);-webkit-text-stroke:0;text-shadow:0 0 26px #FF8A3D66;letter-spacing:6px;transform:none;font-weight:800}
+#start h2,.mtitle h2{color:var(--blue);font:600 20px "Exo 2","Segoe UI",Ubuntu,sans-serif;letter-spacing:5px}
+.eyebrow,#start small,.mtitle small{color:var(--pink);letter-spacing:4px;font:600 13px "Spline Sans Mono",monospace;display:block!important}
+#loadmsg,.rdy{color:var(--mut);font-family:"Spline Sans Mono",monospace;font-size:13px;letter-spacing:1px}
+.lbar{background:#111E30;border:1px solid var(--line);border-radius:2px;height:6px}.lbar i{background:var(--pink)}
+/* tombol */
+.btn{background:var(--pan);color:var(--tx);border:1px solid var(--line);border-radius:3px;box-shadow:none;font-family:"Exo 2","Segoe UI",Ubuntu,sans-serif;letter-spacing:1.5px;text-transform:uppercase;font-weight:700}
+.btn:hover:not(:disabled){background:var(--pan2);border-color:var(--pink);color:var(--pink);transform:none;box-shadow:0 0 14px #FF8A3D55}
+.btn:active:not(:disabled){transform:translateY(1px);box-shadow:none}
+.btn.big,#ck,#chk,#nx,#go,#startBtn,.hb1{background:var(--pink);color:#0A1420;border-color:var(--pink)}
+.btn.big:hover:not(:disabled),#ck:hover,#chk:hover,#nx:hover:not(:disabled),#go:hover{background:#ffb27d;color:#0A1420}
+.btn.on{background:#4a2a14;color:#FFE0C9;border-color:var(--pink)}
+#startBtn:not(:disabled)::after{border-color:var(--pink);border-radius:5px}
+/* menu */
+.mbtn{background:#111E30e6;border:1px solid var(--line);border-left:3px solid var(--pink);border-radius:3px;box-shadow:none;color:var(--tx);backdrop-filter:blur(3px)}
+.mbtn b{color:var(--tx);letter-spacing:3px}.mbtn span{color:var(--mut);opacity:1}
+.mbtn.sel,.mbtn:hover{background:#17273D;border-color:var(--pink);transform:translateX(10px);box-shadow:0 0 18px #FF8A3D44}
+.mbtn .tag,.mbtn .pbtn{color:var(--blue)}
+.mstory .mbtn{border-left-color:var(--blue)}
+/* kartu, papan, panel */
+.card,.setcard,.startcard,.qq,.opt{background:#111E30f2!important;color:var(--tx)!important;border:1px solid var(--line)!important;border-radius:4px!important;box-shadow:0 8px 30px #0008!important}
+.opt:hover:not(:disabled){border-color:var(--pink)!important}.opt.picked{border-color:var(--blue)!important;background:#452B00cc!important}.opt.ok{border-color:#2DD4BF!important;background:#0c3a36!important}.opt.bad{border-color:#FF5449!important;background:#3a1512!important}
+.board{background:linear-gradient(160deg,#0e2236,#0b1a2c)!important;border:1px solid var(--pink)!important;box-shadow:0 0 0 1px #08121e,0 0 30px #FF8A3D33,inset 0 0 40px #0006!important;color:var(--tx)!important;font-family:Ubuntu,Nunito,sans-serif!important;border-radius:4px!important}
+.board .bt{color:var(--blue)!important}
+.top b{color:var(--tx);-webkit-text-stroke:0;text-shadow:0 0 14px #FF8A3D88;letter-spacing:4px}
+.fm,.card .fm,.sim .fm{background:#0b1a2c!important;color:var(--tx)!important;border-color:var(--line)!important}
+.tt th,.tt td{color:var(--tx)}.cell{background:#17273D;color:var(--tx);border-color:var(--line)}
+#mute{background:#111E30cc;border:1px solid var(--line);color:var(--pink);border-radius:3px}
+.c5svg{background:#f4f8fc;border-radius:3px}
+/* simulator rakit */
+.sim2{display:grid;grid-template-columns:132px 1fr;grid-template-rows:minmax(0,1fr) 38px;gap:8px;width:100%;height:100%}
+.sim2 .pal{display:grid;grid-template-columns:1fr 1fr;gap:5px;align-content:start;background:#111E30f2;border:1px solid var(--line);border-radius:4px;padding:6px;overflow:auto}
+.pb{font:600 11px "Exo 2","Segoe UI",Ubuntu,sans-serif;letter-spacing:.5px;color:var(--tx);background:#17273D;border:1px solid var(--line);border-radius:3px;padding:7px 2px;cursor:pointer}
+.pb:hover{border-color:var(--pink);color:var(--pink)}.pb:active{background:#4a2a14}
+.cv{position:relative;min-height:0;background:#0A1420e6;border:1px solid var(--pink);border-radius:4px;box-shadow:0 0 24px #FF8A3D26;overflow:hidden}
+.cv svg{width:100%;height:100%;display:block;touch-action:none;user-select:none}
+.cklist,.ref,.win{position:absolute;z-index:3}
+.cklist{left:8px;bottom:8px;max-width:270px;background:#0A1420f2;border:1px solid var(--line);border-radius:4px;padding:8px 10px;font-size:12px;line-height:1.5}
+.cklist b{color:var(--blue);display:block;margin-bottom:3px;font-family:"Exo 2","Segoe UI",Ubuntu,sans-serif;letter-spacing:1.5px}.cklist .ok{color:#2DD4BF}.cklist .no{color:var(--mut)}.cklist .wn{color:#FF8a80;margin-top:3px}
+.ref{inset:8px;background:#f4f8fcf5;border-radius:4px;padding:6px;text-align:center;color:#0A1420;overflow:auto}.ref .c5svg{height:calc(100% - 20px);width:auto;max-width:100%}.ref small{display:block;font-size:11px}
+.win{top:8px;left:50%;transform:translateX(-50%);background:#0c3a36;color:#7ff3df;border:1px solid #2DD4BF;border-radius:4px;padding:6px 14px;font-weight:700;font-size:13px;white-space:nowrap}
+.tb{grid-column:1/-1;display:flex;gap:6px;align-items:center;flex-wrap:nowrap}
+.tb .btn.sm{font-size:11px;padding:6px 9px;white-space:nowrap}.tb input[type=range]{width:90px}
+.stt{margin-left:auto;font:500 11px "Spline Sans Mono",monospace;color:var(--mut);white-space:nowrap}.stt b{color:var(--pink)}
+.sbar{position:absolute;left:0;right:0;bottom:-44px;text-align:center;color:var(--mut)}
+.m .sim2{grid-template-columns:100px 1fr}.m .tb{flex-wrap:wrap}
+
+/* ===== SHELL TERPADU: sidebar vertikal (kiri) · konten (tengah) · karakter bergerak + teks (kanan) ===== */
+.snav{position:absolute;left:0;top:0;bottom:0;width:208px;z-index:6;display:flex;flex-direction:column;gap:4px;padding:18px 12px;background:linear-gradient(180deg,#0b1626f5,#0A1420f5);border-right:1px solid var(--line);box-shadow:6px 0 30px #0008}
+.snav .lg{font:800 17px "Exo 2","Segoe UI",Ubuntu,sans-serif;letter-spacing:3px;line-height:1.15;color:var(--tx);padding:2px 8px 14px;border-bottom:1px solid var(--line);margin-bottom:10px}
+.snav .lg small{display:block;font:500 9px "Spline Sans Mono",monospace;letter-spacing:1.5px;color:var(--pink);margin-top:6px;line-height:1.4}
+.snav button{display:flex;align-items:center;gap:12px;text-align:left;font:700 14px "Exo 2","Segoe UI",Ubuntu,sans-serif;letter-spacing:2px;color:var(--mut);background:transparent;border:1px solid transparent;border-left:3px solid transparent;padding:12px 12px;border-radius:3px;cursor:pointer;transition:.14s}
+.snav button i{font-style:normal;width:18px;text-align:center;color:var(--blue);font-size:15px}
+.snav button:hover,.snav button.sel{color:var(--tx);background:#17273D;border-left-color:var(--blue)}
+.snav button.on{color:var(--pink);background:#2e2118;border-left-color:var(--pink)}
+.snav .sp{flex:1}.snav .ver{font:500 10px "Spline Sans Mono",monospace;color:var(--mut);letter-spacing:2px;padding:0 8px}
+.m .snav{display:none}
+/* karakter */
+.mc{height:100%;display:flex;justify-content:center;align-items:flex-end;pointer-events:none}.mc.pop{animation:cpop .38s cubic-bezier(.2,.8,.3,1)}
+.mc img{height:100%;max-width:100%;object-fit:contain;object-position:bottom;filter:drop-shadow(0 12px 22px #000b);transform-origin:50% 100%;animation:cbreath 3.8s ease-in-out infinite}
+.mc.talk img{animation:ctalk .34s ease-in-out infinite}
+@keyframes cbreath{0%,100%{transform:translateY(0) scale(1) rotate(-.4deg)}50%{transform:translateY(-5px) scale(1.012,1.018) rotate(.5deg)}}
+@keyframes ctalk{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-8px) rotate(.8deg)}}
+@keyframes cpop{from{opacity:.55;transform:translateY(10px) scale(.985)}}
+.cw{height:420px;width:260px}.m .cw .mc{height:300px}
+/* kotak dialog baru (panel kaca, label nama menyatu) */
+.dlg{background:linear-gradient(180deg,#0e2236f5,#0a1626f5)!important;border:1px solid var(--pink);border-radius:4px;box-shadow:0 0 0 1px #08121e,0 0 28px #FF8A3D33;--fs:18px;--tc:var(--tx)}
+.dlg .nm{position:absolute;left:14px;top:-13px;background:var(--pink);color:#0A1420;font:800 13px "Exo 2","Segoe UI",Ubuntu,sans-serif;letter-spacing:2px;padding:3px 14px;border-radius:2px;z-index:2;text-transform:uppercase}
+.dlg .tx{position:absolute!important;left:20px!important;right:20px!important;top:26px!important;bottom:28px!important;overflow:hidden;color:var(--tx)!important;font-family:Ubuntu,Nunito,sans-serif!important;font-weight:500;line-height:1.45;text-shadow:none!important;-webkit-text-stroke:0!important}
+.dlg .tx .r{color:var(--tx)!important}.dlg .tx .h{color:transparent!important}
+.dlg .nx{position:absolute;right:16px;bottom:8px;color:var(--blue)!important;font-size:14px}
+.m .dlg{--fs:26px}
+/* tata letak desktop */
+body:not(.m) #scene:not(.story):not(.narr) .top{display:none}
+body:not(.m) #scene:not(.story):not(.narr) .panel{left:224px;top:16px;width:688px;height:688px}
+body:not(.m) #scene:not(.story):not(.narr) .cw{left:auto;right:16px;top:12px;bottom:auto;width:340px;height:468px}
+body:not(.m) #scene:not(.story):not(.narr) .dlg{left:928px;right:auto;top:494px;bottom:auto;width:336px;height:208px}
+body:not(.m) #scene:not(.story):not(.narr) .board{height:520px}
+.bg{opacity:1}
+/* menu */
+.mhero{position:absolute;left:244px;top:46px;width:640px}
+.mhero small{display:block;font:600 12px "Spline Sans Mono",monospace;letter-spacing:4px;color:var(--pink)}
+.mhero h1{font-size:62px;line-height:1.02;margin:8px 0 6px;color:var(--tx);letter-spacing:5px;font-weight:800;text-shadow:0 0 26px #FF8A3D66}
+.mhero h2{font:600 18px "Exo 2","Segoe UI",Ubuntu,sans-serif;letter-spacing:5px;color:var(--blue);margin:0 0 22px}
+.mstat{display:flex;align-items:center;gap:6px;margin-bottom:12px}.mlab{font:600 11px "Spline Sans Mono",monospace;letter-spacing:2px;color:var(--mut);margin-right:8px}
+.mstat .st{display:flex;align-items:center;gap:6px;color:var(--mut)}.mstat .st i{font-style:normal;width:22px;height:22px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;font:700 11px "Exo 2","Segoe UI",Ubuntu,sans-serif}
+.mstat .st em{font:600 11px "Exo 2","Segoe UI",Ubuntu,sans-serif;letter-spacing:1px;font-style:normal}.mstat .st.cur{color:var(--pink)}.mstat .st.cur i{border-color:var(--pink);box-shadow:0 0 10px #FF8A3D88}.mstat .st.done{color:#2DD4BF}.mstat .st.done i{background:#0c3a36;border-color:#2DD4BF}
+.mstat .ln{width:20px;height:1px;background:var(--line)}
+.mdesc{color:var(--mut);font-size:14px;margin:0 0 22px;max-width:520px}
+.mcards{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:620px}
+.mcard{text-align:left;padding:18px 20px;background:#111E30e6;border:1px solid var(--line);border-top:3px solid var(--pink);border-radius:3px;color:var(--tx);cursor:pointer;transition:.15s;font-family:inherit}
+.mcard b{display:block;font:800 22px "Exo 2","Segoe UI",Ubuntu,sans-serif;letter-spacing:3px}.mcard span{display:block;color:var(--mut);font-size:13px;margin-top:2px}.mcard em{display:block;font:500 11px "Spline Sans Mono",monospace;color:var(--blue);margin-top:10px;font-style:normal;letter-spacing:1px}
+.mcard:hover{background:#17273D;border-color:var(--pink);box-shadow:0 0 22px #FF8A3D44;transform:translateY(-3px)}
+.mright{position:absolute;right:12px;top:0;bottom:0;width:340px}
+.mbub{position:absolute;left:0;right:0;top:56px;min-height:132px;background:linear-gradient(180deg,#0e2236f5,#0a1626f5);border:1px solid var(--pink);border-radius:4px;padding:26px 18px 16px;box-shadow:0 0 28px #FF8A3D33}
+.mbub .nm{position:absolute;left:14px;top:-13px;background:var(--pink);color:#0A1420;font:800 13px "Exo 2","Segoe UI",Ubuntu,sans-serif;letter-spacing:2px;padding:3px 14px;border-radius:2px;text-transform:uppercase}
+.mbub p{margin:0;font-size:17px;line-height:1.45;color:var(--tx)}
+.mbub::after{content:"";position:absolute;left:60px;bottom:-9px;width:16px;height:16px;background:#0a1626;border-right:1px solid var(--pink);border-bottom:1px solid var(--pink);transform:rotate(45deg)}
+.mchar{position:absolute;left:0;right:0;bottom:0;height:540px}
+.m .mhero{left:20px;top:20px;width:55%}.m .mright{width:40%}.m .mhero h1{font-size:34px}.m .mcards{grid-template-columns:1fr}
+/* simulator: layout 3 baris (kanvas · osiloskop · toolbar) */
+.sim2{grid-template-columns:118px 1fr!important;grid-template-rows:minmax(0,1fr) 206px 38px!important}
+.sim2 .pal{grid-row:1/3}
+.scope{background:#0b1626;border:1px solid #1d5a45;border-radius:6px;padding:6px 8px 8px;box-shadow:inset 0 0 30px #000,0 0 18px #2DD4BF18;display:flex;flex-direction:column;min-height:0}
+.scope .sh{display:flex;justify-content:space-between;font:700 10px "Spline Sans Mono",monospace;letter-spacing:2px;color:#2DD4BF;margin-bottom:4px}.scope .sh span{color:var(--tx);letter-spacing:1px}
+.scope svg{flex:1;min-height:0;width:100%;border-radius:3px;border:1px solid #0a2a20;filter:drop-shadow(0 0 4px #FF8A3D55)}
+.scope polyline{filter:drop-shadow(0 0 3px currentColor)}
+.m .sim2{grid-template-rows:minmax(0,1fr) 150px auto!important}
+
+input[type=range]{accent-color:var(--pink)}
+.snav .sp{flex:1 1 auto}
+body:not(.m) .nar{--ks:.6;--by:150px}body:not(.m) .narr .dlg{height:150px}
+.stt{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;text-align:right;font-size:10px}
+/* ponsel (landscape) */
+.m .mhero{top:10px;left:14px;width:56%}.m .mhero h1{font-size:30px;margin:4px 0}.m .mhero h2,.m .mstat,.m .mdesc,.m .mhero small{display:none}
+.m .mcards{grid-template-columns:1fr 1fr;gap:8px;max-width:none}.m .mcard{padding:10px 12px}.m .mcard b{font-size:16px}.m .mcard em{margin-top:4px}.m .mcard span{font-size:11px}
+.m .mright{width:40%;right:6px}.m .mbub{top:40px;min-height:80px;padding:20px 12px 10px}.m .mbub p{font-size:13px}.m .mchar{height:62%}
+.m .mright .mchar,.m.p .mright .mchar{left:0!important;right:0!important;top:auto!important;bottom:0!important;width:auto!important;height:64%!important}
+.m.p .mhero{width:94%}.m.p .mright{width:100%;right:0;top:auto;bottom:0;height:46%}.m.p .mbub{top:0}.m.p .mright .mchar{height:80%!important}
+
+/* ===== v4: palet bengkel (navy · koral · krem), kontras teks, tata letak baru ===== */
+.snav{background:#0A1420!important;border-right:1px solid var(--line)}
+.snav button{color:#D5DEE8}.snav button.on{color:#FFE0C9;background:#2e2118;border-left-color:var(--pink)}
+.btn,.pb,.mcard{background:#101D2E!important;color:var(--tx)!important}
+.btn:hover:not(:disabled){background:#18304a!important;color:#FFE0C9!important}
+.btn.big,#go,#startBtn,.hb1{background:var(--pink)!important;color:#0A1420!important;border-color:var(--pink)!important}
+#startBtn:disabled{background:#2F4766!important;color:#D5DEE8!important}
+.dlg .nm,.mbub .nm{background:var(--pink)!important;color:#0A1420!important}
+.mbg{background:#0A1420 url(../assets/img/workshop.svg) center/cover no-repeat!important}
+#start{background:#0A1420 url(../assets/img/workshop.svg) center/cover no-repeat!important}
+#start h1{text-shadow:0 2px 0 #0A1420,0 0 24px #0A1420}#start h2,#loadmsg,.eyebrow{text-shadow:0 1px 6px #0A1420}
+/* menu baru */
+body:not(.m) #menu .mhero{left:244px;top:44px;width:390px}
+.mhero .ep{font:500 11px "IBM Plex Mono","Spline Sans Mono",monospace;letter-spacing:2px;color:var(--mut);margin-bottom:12px}.mhero .ep b{color:var(--pink);font-weight:600}
+.mhero h1{font-size:50px;line-height:1.04;margin:0 0 10px;letter-spacing:3px;color:#F3F1EA;text-shadow:0 2px 0 #0A1420}
+.mhero h3{margin:0 0 14px;font:700 14px "Exo 2","Segoe UI",sans-serif;letter-spacing:4px;color:var(--pink)}
+.mhero .mdesc{color:#E6E9EE;font-size:15px;line-height:1.5;max-width:340px;margin:0 0 22px}
+.mbtns{display:flex;gap:12px;flex-wrap:wrap}
+.hb1,.hb2{font:700 14px "Exo 2","Segoe UI",sans-serif;letter-spacing:2px;padding:14px 22px;border-radius:2px;cursor:pointer;display:inline-flex;gap:12px;align-items:center}
+.hb1{border:1px solid var(--pink)}.hb1:hover{filter:brightness(1.12);transform:translateY(-2px)}
+.hb2{background:#0A1420cc!important;color:#F3F1EA!important;border:1px solid #F3F1EA88}.hb2:hover{border-color:#F3F1EA;background:#18304a!important}
+.mmis{position:absolute;right:18px;top:78px;width:250px;background:#0F1B2B;border:1px solid var(--line);border-top:3px solid var(--pink);padding:16px 18px;box-shadow:0 12px 30px #000a}
+.mmis small{font:500 11px "IBM Plex Mono","Spline Sans Mono",monospace;letter-spacing:2px;color:var(--mut)}.mmis small b{color:var(--pink);float:right}
+.mmis h4{margin:10px 0 4px;font:800 28px "Exo 2",Anton,sans-serif;letter-spacing:2px;color:#F3F1EA}.mmis p{margin:0 0 12px;font-size:13px;color:#D5DEE8}
+.mmis ul{list-style:none;margin:0;padding:10px 0 0;border-top:1px solid var(--line)}.mmis li{display:flex;gap:10px;align-items:center;padding:5px 0;font-size:13px;color:#BAC5D1}
+.mmis li i{font-style:normal;width:20px;height:20px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;font-size:11px}.mmis li.cur{color:#FFE0C9}.mmis li.cur i{border-color:var(--pink);color:var(--pink)}.mmis li.done{color:#9fe8d2}.mmis li.done i{background:#12402f;border-color:#3FD0B0}
+body:not(.m) #menu .mright{display:none}
+body:not(.m) #menu .mchar{position:absolute;left:600px;width:330px;right:auto;bottom:0;height:520px}
+body:not(.m) #menu .mbub{position:absolute;left:672px;top:40px;width:300px;right:auto;min-height:104px;background:#0F1B2B;border:1px solid var(--pink)}
+.mbub::after{left:70px!important;background:#0F1B2B!important;border-color:var(--pink)!important}
+.mbub p{color:#F3F1EA;font-size:15px}
+.m .mbub{background:#0F1B2B}.m .mmis{display:none}
+.m .mhero h1{font-size:30px}.m .mbtns{gap:6px}.m .hb1,.m .hb2{padding:8px 12px;font-size:11px}
+/* dialog & panel: latar solid agar teks tidak tembus */
+.dlg{background:#0F1B2B!important;border-color:var(--pink)!important;box-shadow:0 10px 28px #000a!important}
+.board,.card,.setcard,.startcard,.qq,.opt{background:#0F1B2B!important}
+.snav .lg small,.eyebrow,#start small{color:#FFC9A3}
+/* hasil: dua karakter berdampingan */
+.cw.duo{display:flex;gap:0;justify-content:center;align-items:flex-end}.cw.duo .mc{height:100%;width:50%}.cw.duo .mc img{max-width:100%}
+/* simulasi: kotak lebih besar, karakter lebih kecil */
+body:not(.m) #scene.wide:not(.story) .panel{left:220px!important;top:10px!important;width:800px!important;height:700px!important}
+body:not(.m) #scene.wide:not(.story) .cw{right:12px!important;top:14px!important;width:240px!important;height:300px!important}
+body:not(.m) #scene.wide:not(.story) .dlg{left:1030px!important;top:336px!important;width:240px!important;height:310px!important;--fs:15px}
+.sim2{grid-template-columns:112px 1fr!important;grid-template-rows:minmax(0,1fr) 190px 38px!important}
+.scope svg{height:100%}
+body:not(.m) #scene .cw.duo{width:400px!important;right:0!important}
+.cw.duo{gap:0}.cw.duo .mc{width:auto!important;flex:none}.cw.duo .mc img{height:100%;width:auto;max-width:none}.cw.duo .mc+.mc{margin-left:-50px}
+.ring .score,.score{color:#0A1420!important;text-shadow:none!important}
+
+/* ===== v5: video latar bergerak (bengkel steampunk) ===== */
+#stage{position:relative;overflow:hidden;background:#0A1016}
+#bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;pointer-events:none}
+.bgshade{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,#0A1016f2 0%,#0A1016c4 22%,#0A101680 45%,#0A101650 70%,#0A101666 100%),linear-gradient(180deg,#0A101666 0%,#0A101600 25%,#0A101600 60%,#0A1016cc 100%)}
+#stage>.screen{z-index:2}#stage>#mute,#stage>.mute{z-index:9}
+.bg,.mbg,#start,#menu .mbg{background:none!important;background-image:none!important}
+.bg::before,.bg::after,.mbg::before,.mbg::after{display:none!important}
+#start::before,#start::after{display:none!important}
+.mhero h1,#start h1{text-shadow:0 2px 0 #000,0 0 28px #000c}
+.mhero .mdesc,.mhero .ep,#start small,#loadmsg{text-shadow:0 1px 8px #000,0 0 3px #000}
+.top b{text-shadow:0 2px 0 #000,0 0 14px #000}
+/* simulasi di Mode Cerita: jangan pakai tata letak lebar */
+.story .sim2{grid-template-columns:104px 1fr!important;grid-template-rows:minmax(0,1fr) 150px 34px!important}
+.story[data-sec=simulasi] .panel{top:14px!important;height:482px!important;width:780px!important}
+.story .sim2 .pb{font-size:10px;padding:5px 1px}
+/* kartu potret cerita: desain baru */
+.pt{background:linear-gradient(180deg,#1b2d44f2 0%,#0F161Df5 78%)!important;border:1px solid var(--pink)!important;border-radius:6px!important;box-shadow:0 14px 34px #000b!important}
+.pt::after{border-radius:5px!important;box-shadow:inset 0 0 0 1px #ffffff1a!important}
+.pn{background:var(--pink)!important;color:#0A1420!important;font:800 15px "Exo 2","Segoe UI",sans-serif!important;letter-spacing:2px;text-transform:uppercase;border-radius:2px!important;padding:5px 14px!important;box-shadow:none!important;left:0!important;top:14px!important}
+.pt img,.pt[data-k] img,.story[data-sec] .pt[data-k] img{width:480px!important;height:480px!important;translate:-50% 0!important;-webkit-mask-image:linear-gradient(#000 84%,transparent);mask-image:linear-gradient(#000 84%,transparent);filter:drop-shadow(0 8px 16px #000a)!important;image-rendering:auto}
+/* semua panel & tombol memakai latar SOLID (tidak tembus ke video) */
+.cv,.sim2 .pal,.scope,.cklist,.ref{background:#0C131A!important}
+.cv{border-color:var(--pink)}.hb2{background:#0C131A!important}
+.pb,.btn,.snav button.on{background-color:#121B25}
+.top .btn,#back{background:#0C131A!important;color:#F3F1EA!important;border:1px solid var(--line)}
+.hintc{background:#0C131A!important;color:#F3F1EA!important}
+#mute{background:#0C131A!important}
+.stt,.tb .stt{color:#D5DEE8!important;text-shadow:0 1px 4px #000}
+.snav{background:#0A1016!important}
+#loadmsg,.rdy{display:inline-block;background:#0A1016f0;padding:5px 16px;border-radius:2px;color:#F3F1EA!important}
+
+/* ===== v6: tabel terbaca, menu tata letak baru, library ===== */
+.tt,.tt.wide{background:#101D2E!important;color:#F3F1EA!important;border:2px solid var(--line)!important}
+.tt th{background:#0A1016!important;color:#F3F1EA!important;text-shadow:none!important}
+.tt td{background:#101D2E!important;color:#F3F1EA!important;text-shadow:none!important;border-color:var(--line)!important}
+.tt tr:nth-child(even) td{background:#17273a!important}
+.tt td:last-child{background:#12302a!important;color:#D7F5E6!important}.tt tr:nth-child(even) td:last-child{background:#173b33!important}
+.tt tr.hl td{background:#5c4410!important;color:#FFE9B0!important}
+.snav .lg{cursor:pointer}.snav .lg:hover{color:#FFE0C9}
+/* menu: kiri = judul, tombol bertumpuk, kartu misi (pojok kiri bawah); kanan = Gwen + obrolan */
+body:not(.m) #menu .mhero{left:244px;top:38px;width:420px}
+.mbtns{flex-direction:column;align-items:flex-start;gap:10px}.mbtns .hb1,.mbtns .hb2{min-width:250px;justify-content:space-between}
+body:not(.m) #menu .mmis{left:244px;right:auto;top:auto;bottom:22px;width:360px;padding:12px 16px}
+.mmis h4{font-size:22px;margin:6px 0 2px}.mmis p{margin:0 0 8px}.mmis ul{display:grid;grid-template-columns:1fr 1fr;column-gap:14px;padding-top:6px}.mmis li{padding:3px 0}
+body:not(.m) #menu .mchar{left:auto;right:36px;width:360px;height:540px}
+body:not(.m) #menu .mbub{left:auto;right:56px;top:34px;width:330px}
+body:not(.m) #menu .mbub::after{left:auto!important;right:120px}
+/* library */
+.lib{display:grid;grid-template-columns:206px 1fr;gap:10px;height:100%;min-height:0}
+.ll{background:#0C131A;border:1px solid var(--line);border-radius:4px;padding:6px;overflow:auto;display:flex;flex-direction:column;gap:5px}
+.li{display:flex;gap:8px;align-items:center;text-align:left;background:#121B25;border:1px solid var(--line);border-radius:3px;padding:5px 6px;color:var(--tx);cursor:pointer;font-family:inherit}
+.li:hover{border-color:var(--pink)}.li.on{background:#2e2118;border-color:var(--pink)}
+.li .lt{width:46px;height:38px;background:#fff;border-radius:3px;display:grid;place-items:center;overflow:hidden;flex:none}.li .lt img,.li .lt svg{max-width:100%;max-height:100%;object-fit:contain}
+.li b{display:block;font-size:12px;line-height:1.2;color:#F3F1EA}.li small{font:500 10px "Spline Sans Mono",monospace;color:#BAC5D1}
+.ld{background:#0C131A;border:1px solid var(--pink);border-radius:4px;padding:12px 14px;overflow:auto;color:#F3F1EA;display:flex;flex-direction:column;gap:10px}
+.lh{display:flex;gap:14px;align-items:center}.lp{width:210px;height:140px;flex:none;background:#fff;border-radius:6px;display:grid;place-items:center;overflow:hidden}.lp img,.lp svg{max-width:100%;max-height:100%;object-fit:contain}
+.lh small{font:600 11px "Spline Sans Mono",monospace;letter-spacing:2px;color:var(--pink)}.lh h3{margin:2px 0;font:800 24px "Exo 2","Segoe UI",sans-serif;color:#F3F1EA;letter-spacing:1px}.lh em{display:block;font-style:normal;font-size:12px;color:#7CC7FF;margin-bottom:4px}.lh p{margin:0;font-size:13.5px;line-height:1.45;color:#E6E9EE}
+.lk{display:grid;grid-template-columns:1fr;gap:6px}.lk b{font:700 11px "Spline Sans Mono",monospace;letter-spacing:1.5px;color:#7CC7FF;text-transform:uppercase}.lk p{margin:1px 0 0;font-size:13px;line-height:1.4;color:#E6E9EE}
+.lsig{background:#0A1016;border:1px solid #1d5a45;border-radius:4px;padding:8px 10px}.lsh{display:flex;justify-content:space-between;font:700 10px "Spline Sans Mono",monospace;letter-spacing:2px;color:#2DD4BF}.lsh span{color:#F3F1EA}
+.lsig svg{width:100%;height:120px;display:block;margin:4px 0;border-radius:3px}.lc{margin:2px 0 0;font-size:12.5px;color:#E6E9EE}.lpot{display:flex;gap:10px;align-items:center;font-size:12px;color:#F3F1EA;margin-top:4px}.lpot input{flex:1}
+.ref{background:#f4f8fc!important;color:#0A1420!important}.ref small{color:#0A1420!important}
+.chip{background:#17273a!important;color:#F3F1EA!important;border:1px solid var(--line)!important;text-shadow:none!important}
+.credlink{background:#101D2E!important;color:#F3F1EA!important;border:1px solid var(--line)!important}
+body:not(.m) #menu .mbub{right:84px!important;top:70px!important}
+body:not(.m) #menu .mbub::after{right:90px!important}
+
+/* ===== v7: dua latar video, sidebar kaca + efek hover ala game balap, palet baja/oranye ===== */
+#bgv,#bgv2{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;pointer-events:none;opacity:0;transition:opacity .9s ease}
+#stage[data-bg=start] #bgv,#stage[data-bg=main] #bgv2{opacity:1}
+#bgv2{filter:brightness(.7) saturate(.85) contrast(1.05)}
+#stage[data-bg=main] .bgshade{background:linear-gradient(90deg,#0B1118f2 0%,#0B1118e0 22%,#0B1118c4 48%,#0B1118b0 100%),linear-gradient(180deg,#0B111888 0%,#0B111800 30%,#0B1118d0 100%)}
+[hidden]{display:none!important}
+/* sidebar: kaca buram — video tetap terlihat sampai ke tepi kiri */
+.snav{background:linear-gradient(90deg,#070B10e6 0%,#0A1016c4 100%)!important;backdrop-filter:blur(9px) saturate(1.15);-webkit-backdrop-filter:blur(9px) saturate(1.15);border-right:1px solid #ffffff22!important}
+.snav .lg{color:#fff;text-shadow:0 2px 6px #000}.snav .lg small{color:#FFC9A3}.snav .ver{color:#D5DEE8}
+.snav button{position:relative;isolation:isolate;color:#F5F7FA!important;text-shadow:0 1px 4px #000;border:0!important;border-radius:0!important;background:transparent!important;transition:transform .16s cubic-bezier(.2,.8,.3,1),filter .16s,color .12s}
+.snav button i{color:#FFB27D!important;transition:color .12s}
+.snav button::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#FF8A3D,#FF6A1A);clip-path:polygon(0 0,100% 0,calc(100% - 16px) 100%,0 100%);opacity:0;transform:translateX(-18px);transition:opacity .16s,transform .16s}
+.snav button:hover,.snav button.sel,.snav button:focus-visible{transform:translateX(12px) scale(1.05);color:#0A1016!important;text-shadow:none;filter:drop-shadow(5px 6px 0 #000b) drop-shadow(0 0 16px #FF8A3D99);outline:none}
+.snav button:hover i,.snav button.sel i{color:#0A1016!important}
+.snav button:hover::before,.snav button.sel::before,.snav button:focus-visible::before{opacity:1;transform:none}
+.snav button.on{color:#FFE0C9!important;background:linear-gradient(90deg,#FF8A3D40,#FF8A3D00)!important;box-shadow:inset 4px 0 0 #FF8A3D}
+.snav button.on:hover{color:#0A1016!important}
+.snav .sx{margin-top:8px;border:1px solid #ffffff44!important;font-size:12px!important;justify-content:flex-start}
+.snav .sx.exit{box-shadow:inset 0 0 0 1px #ff6b6b66;color:#FFD0D0!important}.snav .sx.exit i{color:#ff8a8a!important}
+.snav .sx.exit:hover{color:#fff!important}.snav .sx.exit::before{background:linear-gradient(90deg,#d63a3a,#ff5a4a)}
+/* konfirmasi keluar & layar keluar */
+.cfm{position:absolute;inset:0;z-index:80;display:grid;place-items:center;background:#05080dcc;backdrop-filter:blur(4px)}
+.cbox{width:min(460px,90%);background:#0C131A;border:1px solid #ffffff2a;border-top:4px solid var(--pink);padding:26px 28px;box-shadow:0 24px 60px #000c;text-align:center}
+.cbox h3{margin:0 0 10px;font:800 24px "Exo 2","Segoe UI",sans-serif;letter-spacing:1px;color:#fff}.cbox p{margin:0 0 22px;color:#D5DEE8;font-size:15px;line-height:1.5}
+.cbtn{display:flex;gap:12px;justify-content:center}.cbtn button{font:800 14px "Exo 2","Segoe UI",sans-serif;letter-spacing:2px;padding:13px 26px;cursor:pointer;border-radius:2px;min-width:150px}
+.cy{background:#d63a3a;color:#fff;border:1px solid #ff7a7a}.cy:hover{filter:brightness(1.15)}.cn{background:var(--pink);color:#0A1016;border:1px solid var(--pink)}.cn:hover{filter:brightness(1.1)}
+.cbtn button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.exs{position:absolute;inset:0;z-index:90;display:flex;flex-direction:column;gap:12px;align-items:center;justify-content:center;background:#05080d;text-align:center;color:#fff}
+.exs h2{margin:0;font:800 34px "Exo 2","Segoe UI",sans-serif;letter-spacing:2px}.exs p{margin:0 0 14px;color:#C3CDD8}.exs button{font:800 14px "Exo 2";letter-spacing:2px;padding:13px 30px;background:var(--pink);color:#0A1016;border:0;border-radius:2px;cursor:pointer}
+/* palet simulasi: simbol komponen + nilai */
+.sim2{grid-template-columns:152px 1fr!important}.story .sim2{grid-template-columns:136px 1fr!important}
+.sim2 .pal{grid-template-columns:1fr 1fr;gap:5px;padding:6px}
+.pb{display:flex!important;flex-direction:column;align-items:center;gap:1px;padding:4px 2px 3px!important;font-size:10px!important;line-height:1.1}
+.pb svg{width:100%;height:34px;display:block;pointer-events:none}.pb span{color:#F5F7FA;font-weight:700;pointer-events:none}
+.pb:hover{border-color:var(--pink)!important;background:#1b2a3a!important}
+.m .sim2{grid-template-columns:112px 1fr!important}
+#bgv2{filter:brightness(1) saturate(.95) contrast(1.05)!important}
+#stage[data-bg=main] .bgshade{background:linear-gradient(90deg,#0B1118ec 0%,#0B1118d0 24%,#0B111896 52%,#0B111860 78%,#0B111850 100%),linear-gradient(180deg,#0B111866 0%,#0B111800 28%,#0B1118a8 100%)!important}
+#stage[data-bg=main] .mhero h1,#stage[data-bg=main] .mhero .mdesc,#stage[data-bg=main] .mhero .ep,#stage[data-bg=main] .mhero h3{text-shadow:0 2px 3px #000,0 0 14px #000,0 0 28px #000b}
+.pb svg{height:38px!important}
+
+/* ===== loading screen ===== */
+#loader{position:absolute;inset:0;z-index:50;background:#03070d;opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}
+#loader.on{opacity:1;visibility:visible}
+#loader video{width:100%;height:100%;object-fit:cover}
+.ldb{position:absolute;left:0;right:0;bottom:0;padding:90px 5% 28px;background:linear-gradient(#03070d00,#03070df2 65%);color:#fff;font-family:Nunito,sans-serif}
+.ldb h2{margin:0;font:400 44px Anton,sans-serif;letter-spacing:2px}
+.ldb p{margin:4px 0 14px;font-size:15px;color:#e8eef5}
+.ldr{height:10px;background:#ffffff30;transform:skewX(-20deg);overflow:hidden}
+.ldr i{display:block;height:100%;width:0;background:linear-gradient(90deg,#ff6a1a,#ffd08a)}
+.ldb b{display:block;text-align:right;margin-top:8px;font-size:20px}
+/* ===== sidebar menyatu dengan panel kanan (gradasi) ===== */
+.snav{background:transparent!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.snav::before{content:"";position:absolute;top:0;bottom:0;left:0;width:235%;z-index:-1;pointer-events:none;background:linear-gradient(90deg,#04101ffa 0%,#082039ee 26%,#0b2b47b3 46%,#0b2b4755 70%,#0b2b4700 100%)}
+.snav .lg{border-bottom:0!important;background:linear-gradient(90deg,#ff8a3d,#ff8a3d00) bottom/100% 2px no-repeat}
+/* ===== kontras ===== */
+:root{--tx:#fff;--mut:#d5e2ef}
+#stage[data-bg=main] .bgshade{background:linear-gradient(90deg,#04101fd9 0%,#06101a99 40%,#06101a66 100%)!important}
+/* ===== gradasi sidebar: hitam, berhenti sebelum konten ===== */
+.snav::before{width:118%;background:linear-gradient(90deg,#000 0%,#000000f0 55%,#000000a8 80%,#0000 100%)}
+#stage[data-bg=main] .bgshade{background:linear-gradient(90deg,#000000d9 0%,#06090d88 40%,#06090d66 100%)!important}
+/* ===== potret mode cerita: rasio asli, tidak gepeng ===== */
+.pt img,.pt[data-k] img,.story[data-sec] .pt[data-k] img{left:0!important;bottom:0!important;width:100%!important;height:92%!important;translate:none!important;object-fit:contain!important;object-position:center bottom!important}
